@@ -1,7 +1,8 @@
-# 功能：星穹铁道风格一对一回合制战斗主程序，组装角色与 Boss 并调用 battle 流程。
+ # 功能：星穹铁道风格一对一回合制战斗主程序，组装角色与 Boss 并调用 battle 流程。
 import random
 import sys
 
+#登记
 # 运行时不生成 __pycache__，避免在项目目录落盘缓存文件
 sys.dont_write_bytecode = True
 
